@@ -8,7 +8,7 @@ type TIngredientsState = {
   selectedIngredients: TIngredient | null;
 };
 
-const initialState: TIngredientsState = {
+export const initialState: TIngredientsState = {
   items: undefined,
   isLoading: false,
   selectedIngredients: null

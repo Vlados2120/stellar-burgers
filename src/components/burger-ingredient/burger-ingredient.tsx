@@ -3,11 +3,11 @@ import { useLocation } from 'react-router-dom';
 
 import { BurgerIngredientUI } from '@ui';
 import { TBurgerIngredientProps } from './type';
-import { useDispatch } from '../../services/store';
+import { useDispatch } from '../../services/slices/store/store';
 import {
   setBun,
   addIngredient
-} from '../../services/slices/burger-constructor';
+} from '../../services/slices/burger-constructor/burger-constructor';
 
 export const BurgerIngredient: FC<TBurgerIngredientProps> = memo(
   ({ ingredient, count }) => {
@@ -28,6 +28,7 @@ export const BurgerIngredient: FC<TBurgerIngredientProps> = memo(
         count={count}
         locationState={{ background: location }}
         handleAdd={handleAdd}
+        data-cy={`ingredient-${ingredient._id}`}
       />
     );
   }

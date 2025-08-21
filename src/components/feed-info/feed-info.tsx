@@ -2,12 +2,12 @@ import { FC } from 'react';
 
 import { TOrder } from '@utils-types';
 import { FeedInfoUI } from '@ui';
-import { useSelector } from '../../services/store';
+import { useSelector } from '../../services/slices/store/store';
 import {
   selectOrders,
   selectTotal,
   selectTotalToday
-} from '../../services/slices/feed';
+} from '../../services/slices/feed/feed';
 
 const getOrders = (orders: TOrder[], status: string): number[] =>
   orders

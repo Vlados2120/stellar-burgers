@@ -1,7 +1,10 @@
 import React, { FC, ReactNode } from 'react';
 import { Navigate, useLocation } from 'react-router-dom';
-import { useSelector } from '../../services/store';
-import { selectIsLoading, selectUser } from '../../services/slices/profile';
+import { useSelector } from '../../services/slices/store/store';
+import {
+  selectIsLoading,
+  selectUser
+} from '../../services/slices/profile/profile';
 import { Preloader } from '@ui';
 
 interface AuthorizedProps {

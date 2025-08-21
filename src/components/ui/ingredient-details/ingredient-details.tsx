@@ -24,11 +24,11 @@ export const IngredientDetailsUI: FC<IngredientDetailsUIProps> = memo(
             <p className={`text mb-2 ${styles.text}`}>Белки, г</p>
             <p className='text text_type_digits-default'>{proteins}</p>
           </li>
-          <li className={styles.nutritional_value}>
+          <li className={styles.nutritional_value} data-cy='ingredient-fat'>
             <p className={`text mb-2 ${styles.text}`}>Жиры, г</p>
             <p className='text text_type_digits-default'>{fat}</p>
           </li>
-          <li className={styles.nutritional_value}>
+          <li className={styles.nutritional_value} data-cy='ingredient-carbs'>
             <p className={`text mb-2 ${styles.text}`}>Углеводы, г</p>
             <p className='text text_type_digits-default'>{carbohydrates}</p>
           </li>
