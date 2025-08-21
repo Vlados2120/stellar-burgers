@@ -1,11 +1,8 @@
 import React, { FC, memo } from 'react';
 import styles from './burger-constructor-element.module.css';
-import {
-  ConstructorElement,
-  MoveButton
-} from '@zlden/react-developer-burger-ui-components';
+import { ConstructorElement } from '@zlden/react-developer-burger-ui-components';
 import { BurgerConstructorElementUIProps } from './type';
-
+import { MoveButton } from '@zlden/react-developer-burger-ui-components';
 export const BurgerConstructorElementUI: FC<BurgerConstructorElementUIProps> =
   memo(
     ({
@@ -23,7 +20,10 @@ export const BurgerConstructorElementUI: FC<BurgerConstructorElementUIProps> =
           isUpDisabled={index === 0}
           isDownDisabled={index === totalItems - 1}
         />
-        <div className={`${styles.element_fullwidth} ml-2`}>
+        <div
+          className={`${styles.element_fullwidth} ml-2`}
+          data-cy='ingredient-burger'
+        >
           <ConstructorElement
             text={ingredient.name}
             price={ingredient.price}

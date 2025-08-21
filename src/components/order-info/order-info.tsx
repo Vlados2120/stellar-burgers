@@ -3,13 +3,13 @@ import { useParams } from 'react-router-dom';
 
 import { OrderInfoUI, Preloader } from '@ui';
 import { TIngredient } from '@utils-types';
-import { useDispatch, useSelector } from '../../services/store';
+import { useDispatch, useSelector } from '../../services/slices/store/store';
 import {
   fetchOrderByNumber,
   selectOrderData,
   selectOrderRequest
-} from '../../services/slices/order';
-import { selectIngredients } from '../../services/slices/ingredients';
+} from '../../services/slices/order/order';
+import { selectIngredients } from '../../services/slices/ingredients/ingredients';
 
 export const OrderInfo: FC = () => {
   const { number } = useParams();

@@ -3,19 +3,19 @@ import { useLocation, useNavigate } from 'react-router-dom';
 
 import { TConstructorIngredient } from '@utils-types';
 import { BurgerConstructorUI } from '@ui';
-import { useDispatch, useSelector } from '../../services/store';
+import { useDispatch, useSelector } from '../../services/slices/store/store';
 
 import {
   clearConstructor,
   selectConstructorItems
-} from '../../services/slices/burger-constructor';
+} from '../../services/slices/burger-constructor/burger-constructor';
 import {
   clearPlacedOrderData,
   placeOrder,
   selectOrderRequest,
   selectPlacedOrderData
-} from '../../services/slices/order';
-import { selectUser } from '../../services/slices/profile';
+} from '../../services/slices/order/order';
+import { selectUser } from '../../services/slices/profile/profile';
 
 export const BurgerConstructor: FC = () => {
   const dispatch = useDispatch();

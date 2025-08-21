@@ -5,7 +5,7 @@ type TProfileState = {
   isError: boolean;
 };
 
-const initialState: TProfileState = {
+export const initialState: TProfileState = {
   isError: false
 };
 

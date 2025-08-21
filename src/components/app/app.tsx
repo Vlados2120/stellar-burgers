@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
-import { useDispatch } from '../../services/store';
+import { useDispatch } from '../../services/slices/store/store';
 
 import {
   ConstructorPage,
@@ -22,8 +22,8 @@ import { OrderDetailsModal } from '../modal/order-details-modal';
 import { OrderDetails } from '../../pages/order-details/order-details';
 import { IngredientDetailsPage } from '../../pages/ingredient-details-page.tsx/ingredients-details-page';
 
-import { getUser } from '../../services/slices/profile';
-import { fetchIngredients } from '../../services/slices/ingredients';
+import { getUser } from '../../services/slices/profile/profile';
+import { fetchIngredients } from '../../services/slices/ingredients/ingredients';
 
 import '../../index.css';
 import styles from './app.module.css';

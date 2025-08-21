@@ -1,17 +1,17 @@
 import { combineReducers, configureStore } from '@reduxjs/toolkit';
-import ingredientsSlice from './slices/ingredients';
-import burgerConstructorSlice from './slices/burger-constructor';
-import orderSlice from './slices/order';
-import profileSlice from './slices/profile';
-import feedSlice from './slices/feed';
+import ingredientsSlice from '../ingredients/ingredients';
+import burgerConstructorSlice from '../burger-constructor/burger-constructor';
+import orderSlice from '../order/order';
+import profileSlice from '../profile/profile';
+import feedSlice from '../feed/feed';
 
 import {
   TypedUseSelectorHook,
   useDispatch as dispatchHook,
   useSelector as selectorHook
 } from 'react-redux';
-import loginSlice from './slices/login';
-import registerSlice from './slices/register';
+import loginSlice from '../login/login';
+import registerSlice from '../register/register';
 
 export const rootReducer = combineReducers({
   ingredients: ingredientsSlice.reducer,
